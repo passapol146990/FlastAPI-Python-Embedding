@@ -1,0 +1,13 @@
+# Core dependencies
+fastapi
+uvicorn[standard]
+pydantic
+
+# ML/AI
+sentence-transformers
+transformers
+torch
+
+# Database & Cache
+redis
+pymongo
